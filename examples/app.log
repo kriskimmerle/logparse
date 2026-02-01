@@ -1,0 +1,20 @@
+2024-01-15 10:23:45,123 - myapp.server - INFO - Server started on port 8080
+2024-01-15 10:23:45,456 - myapp.db - INFO - Connected to database postgres://localhost:5432/myapp
+2024-01-15 10:23:46,789 - myapp.auth - INFO - User 'admin' logged in from 192.168.1.2
+2024-01-15 10:23:47,012 - myapp.api - DEBUG - Processing request GET /api/users
+2024-01-15 10:24:01,234 - myapp.api - INFO - Returned 25 users in 0.045s
+2024-01-15 10:24:15,456 - myapp.auth - WARNING - Failed login attempt for user 'admin' from 10.0.0.10
+2024-01-15 10:24:30,789 - myapp.upload - ERROR - File upload failed: disk full at /var/uploads
+2024-01-15 10:24:30,790 - myapp.upload - ERROR - Traceback (most recent call last):
+2024-01-15 10:24:30,791 - myapp.upload - ERROR -   File "/app/upload.py", line 45, in handle_upload
+2024-01-15 10:24:30,792 - myapp.upload - ERROR -     save_file(data, path)
+2024-01-15 10:24:30,793 - myapp.upload - ERROR - OSError: [Errno 28] No space left on device
+2024-01-15 10:25:00,123 - myapp.api - DEBUG - Cache hit for /api/users (TTL: 60s)
+2024-01-15 10:25:15,456 - myapp.api - INFO - Processing request GET /api/users/1
+2024-01-15 10:25:30,789 - myapp.api - WARNING - Rate limit approaching for IP 10.0.0.5 (95/100)
+2024-01-15 10:26:00,012 - myapp.proxy - ERROR - Upstream server timeout: gateway returned 502
+2024-01-15 10:26:00,013 - myapp.proxy - CRITICAL - Circuit breaker OPEN for upstream: 3 consecutive failures
+2024-01-15 10:26:15,234 - myapp.health - INFO - Health check passed: db=ok, cache=ok, disk=warning
+2024-01-15 10:26:30,456 - myapp.api - INFO - User 3 updated by admin
+2024-01-15 10:26:45,789 - myapp.search - DEBUG - Search query: q=hello, results=42, took=0.012s
+2024-01-15 10:27:00,012 - myapp.server - INFO - Graceful shutdown initiated

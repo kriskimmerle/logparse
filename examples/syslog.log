@@ -1,0 +1,14 @@
+Jan 15 10:23:45 webserver sshd[1234]: Accepted publickey for admin from 192.168.1.2 port 52413 ssh2
+Jan 15 10:23:46 webserver systemd[1]: Started nginx.service - A high performance web server.
+Jan 15 10:24:01 webserver nginx[5678]: 192.168.1.1 GET /api/users 200
+Jan 15 10:24:15 webserver sshd[1234]: Failed password for invalid user root from 10.0.0.10 port 43210 ssh2
+Jan 15 10:24:16 webserver sshd[1234]: Failed password for invalid user root from 10.0.0.10 port 43211 ssh2
+Jan 15 10:24:17 webserver sshd[1234]: Failed password for invalid user root from 10.0.0.10 port 43212 ssh2
+Jan 15 10:24:30 webserver kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:1a:2b:3c:4d:5e SRC=10.0.0.10 DST=192.168.1.100 PROTO=TCP DPT=22
+Jan 15 10:25:00 webserver cron[9012]: (root) CMD (/usr/local/bin/backup.sh)
+Jan 15 10:25:30 webserver nginx[5678]: upstream timed out (110: Connection timed out)
+Jan 15 10:26:00 webserver postfix[3456]: warning: connect to smtp.example.com[93.184.216.34]:587: Connection refused
+Jan 15 10:26:15 webserver sshd[1234]: Disconnecting: Too many authentication failures for root from 10.0.0.10
+Jan 15 10:26:30 dbserver mysqld[7890]: InnoDB: ERROR: the age of the last checkpoint is 9433345
+Jan 15 10:26:45 dbserver mysqld[7890]: InnoDB: Warning: a long semaphore wait
+Jan 15 10:27:00 webserver systemd[1]: Stopping nginx.service...

@@ -1,0 +1,10 @@
+{"timestamp": "2024-01-15T10:23:45.123Z", "level": "info", "message": "Application started", "service": "api-gateway", "version": "2.1.0"}
+{"timestamp": "2024-01-15T10:23:46.456Z", "level": "info", "message": "Database connection established", "service": "api-gateway", "host": "db-primary.internal", "pool_size": 10}
+{"timestamp": "2024-01-15T10:24:15.789Z", "level": "warning", "message": "Slow query detected", "service": "user-service", "query": "SELECT * FROM users WHERE email LIKE '%@example.com'", "duration_ms": 2345}
+{"timestamp": "2024-01-15T10:24:30.012Z", "level": "error", "message": "Request failed", "service": "upload-service", "error": "ENOSPC: no space left on device", "path": "/api/upload", "method": "POST"}
+{"timestamp": "2024-01-15T10:25:00.234Z", "level": "info", "message": "Cache warmed", "service": "api-gateway", "keys": 1500, "duration_ms": 230}
+{"timestamp": "2024-01-15T10:25:30.456Z", "level": "warning", "message": "Rate limit threshold reached", "service": "api-gateway", "ip": "10.0.0.5", "requests": 95, "limit": 100}
+{"timestamp": "2024-01-15T10:26:00.789Z", "level": "error", "message": "Upstream timeout", "service": "proxy", "upstream": "backend-1.internal:8080", "timeout_ms": 30000}
+{"timestamp": "2024-01-15T10:26:00.790Z", "level": "critical", "message": "Circuit breaker opened", "service": "proxy", "upstream": "backend-1.internal:8080", "failures": 3, "threshold": 3}
+{"timestamp": "2024-01-15T10:26:15.012Z", "level": "info", "message": "Health check passed", "service": "api-gateway", "checks": {"db": "ok", "cache": "ok", "disk": "warning"}}
+{"timestamp": "2024-01-15T10:27:00.234Z", "level": "info", "message": "Graceful shutdown complete", "service": "api-gateway", "uptime_seconds": 195}
